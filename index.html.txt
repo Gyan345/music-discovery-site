@@ -1,0 +1,27 @@
+<body>
+  <header>
+    <h1>🎧 VibeFind</h1>
+    <p>Discover music by your mood</p>
+  </header>
+
+  <section class="mood-section">
+    <h2>Select your vibe</h2>
+    <div class="moods">
+      <button>Chill</button>
+      <button>Happy</button>
+      <button>Focus</button>
+      <button>Energetic</button>
+    </div>
+  </section>
+
+  <section class="songs">
+    <h2>Recommended for you</h2>
+    <div class="song-grid">
+      <div class="card">🎵 Song 1</div>
+      <div class="card">🎵 Song 2</div>
+      <div class="card">🎵 Song 3</div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
